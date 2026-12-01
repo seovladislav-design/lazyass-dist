@@ -10,24 +10,25 @@
 заводу. Нову версію сервер ставить лише з цифровим підписом і за 2 хвилини сам повертає попередню, якщо нова не
 запрацювала.
 
-## Агент сервера 1.1.0
+## Агент сервера 1.1.1
 
-Агент 1.1.0 працює з LazyAss 1.10.0 і новішими. Сервер, де вже стоїть агент 1.0.0, оновлюйте з LazyAss: «Сервери» → сервер →
-«Оновити агента до …» (код). Команди нижче — для нового сервера.
+Агент 1.1.1 працює з LazyAss 1.10.0 і новішими; з ним «Завод» працює і зі свіжою HestiaCP (1.10.7 і новішими). Сервер, де
+вже стоїть агент 1.0.0 або 1.1.0, оновлюйте з LazyAss: «Сервери» → сервер → «Оновити агента до …» (код). Команди нижче —
+для нового сервера.
 
 Команда встановлення агента (у LazyAss її показано вже з кодом; тут замість коду — підказка):
 
 ```
- curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.1.0/la-agent.sh && echo '174783391b8e53f3184eca90bd66a510d605b0baec302fc3c1f3889b0a175223  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh <<< '<код підключення з LazyAss>'
+ curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.1.1/la-agent.sh && echo 'b9f69fdae1795ca7c8a19746628d73e68ba3ae66b0634237f64ba0ee82d45f4f  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh <<< '<код підключення з LazyAss>'
 ```
 
 Перевірка без змін (нічого не встановлює):
 
 ```
- curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.1.0/la-agent.sh && echo '174783391b8e53f3184eca90bd66a510d605b0baec302fc3c1f3889b0a175223  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh --check
+ curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.1.1/la-agent.sh && echo 'b9f69fdae1795ca7c8a19746628d73e68ba3ae66b0634237f64ba0ee82d45f4f  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh --check
 ```
 
-sha256 інсталятора la-agent.sh: `17478339 1b8e53f3 184eca90 bd66a510 d605b0ba ec302fc3 c1f3889b 0a175223`
+sha256 інсталятора la-agent.sh: `b9f69fda e1795ca7 c8a19746 628d73e6 8ba3ae66 b0634237 f64ba0ee 82d45f4f`
 
 Підпис релізів: `E97E 7786 3A4C 5942 80E0 522C 1086 6CF9`
 

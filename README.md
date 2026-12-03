@@ -10,25 +10,25 @@
 заводу. Нову версію сервер ставить лише з цифровим підписом і за 2 хвилини сам повертає попередню, якщо нова не
 запрацювала.
 
-## Агент сервера 1.2.0
+## Агент сервера 1.2.1
 
-Агент 1.2.0 працює з LazyAss 1.10.0 і новішими; автоматична зміна NS в Укрнеймс (LazyAss 1.12.0) працює тільки з ним і
-тільки на сервері заводу. Сервер, де вже стоїть агент 1.0.0–1.1.2, оновлюйте з LazyAss: «Сервери» → сервер → «Оновити
+Агент 1.2.1 працює з LazyAss 1.10.0 і новішими; автоматична зміна NS в Укрнеймс (LazyAss 1.12.1) працює тільки з ним і
+тільки на сервері заводу. Сервер, де вже стоїть агент 1.0.0–1.2.0, оновлюйте з LazyAss: «Сервери» → сервер → «Оновити
 агента до …» (код). Команди нижче — для нового сервера.
 
 Команда встановлення агента (у LazyAss її показано вже з кодом; тут замість коду — підказка):
 
 ```
- curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.2.0/la-agent.sh && echo 'd4d7ab48ebf969ddec027870fe3be76492f68b7fa6d49ab2aca2d817d29468b4  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh <<< '<код підключення з LazyAss>'
+ curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.2.1/la-agent.sh && echo '9b95df55105ec026f80e0b72be9072277b1dd60d90ae9e25f3429efb95891d38  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh <<< '<код підключення з LazyAss>'
 ```
 
 Перевірка без змін (нічого не встановлює):
 
 ```
- curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.2.0/la-agent.sh && echo 'd4d7ab48ebf969ddec027870fe3be76492f68b7fa6d49ab2aca2d817d29468b4  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh --check
+ curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.2.1/la-agent.sh && echo '9b95df55105ec026f80e0b72be9072277b1dd60d90ae9e25f3429efb95891d38  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh --check
 ```
 
-sha256 інсталятора la-agent.sh: `d4d7ab48 ebf969dd ec027870 fe3be764 92f68b7f a6d49ab2 aca2d817 d29468b4`
+sha256 інсталятора la-agent.sh: `9b95df55 105ec026 f80e0b72 be907227 7b1dd60d 90ae9e25 f3429efb 95891d38`
 
 Підпис релізів: `E97E 7786 3A4C 5942 80E0 522C 1086 6CF9`
 

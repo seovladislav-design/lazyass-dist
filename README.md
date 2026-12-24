@@ -10,25 +10,23 @@
 заводу. Нову версію сервер ставить лише з цифровим підписом і за 2 хвилини сам повертає попередню, якщо нова не
 запрацювала.
 
-## Агент сервера 1.2.2
+## Агент сервера 1.3.0
 
-Агент 1.2.2 працює з LazyAss 1.10.0 і новішими; новий сайт заводу без Yoast SEO (свій SEO-модуль, LazyAss 1.13.6) і
-надійніше передавання теми — з ним і тільки на сервері заводу. Сервер, де вже стоїть агент 1.0.0–1.2.1, оновлюйте з
-LazyAss: «Сервери» → сервер → «Оновити агента до …» (код). Команди нижче — для нового сервера.
+Агент 1.3.0 працює з LazyAss 1.10.0 і новішими. З LazyAss 1.15.0 сервер заводу сам збирає тему сайту підписаним «двигуном сайтів», сторінки йдуть по одній, а ваші правки у WordPress зберігаються — це лише на сервері заводу. Сервер, де вже стоїть агент 1.0.0–1.2.2, оновлюйте з LazyAss: «Сервери» → сервер → «Оновити агента до …» (код). Команди нижче — для нового сервера.
 
 Команда встановлення агента (у LazyAss її показано вже з кодом; тут замість коду — підказка):
 
 ```
- curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.2.2/la-agent.sh && echo 'ee3aedd091a550b9693669325a0fcf75e893f6507403886b24e58d3e8390f293  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh <<< '<код підключення з LazyAss>'
+ curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.3.0/la-agent.sh && echo 'c9456c660be58f987631ebf1f35addbc345b3b86393e31d9ffe4cc3cb2c9ba39  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh <<< '<код підключення з LazyAss>'
 ```
 
 Перевірка без змін (нічого не встановлює):
 
 ```
- curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.2.2/la-agent.sh && echo 'ee3aedd091a550b9693669325a0fcf75e893f6507403886b24e58d3e8390f293  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh --check
+ curl -fsSLo la-agent.sh https://github.com/seovladislav-design/lazyass-dist/releases/download/agent-1.3.0/la-agent.sh && echo 'c9456c660be58f987631ebf1f35addbc345b3b86393e31d9ffe4cc3cb2c9ba39  la-agent.sh' | sha256sum -c - && sudo bash la-agent.sh --check
 ```
 
-sha256 інсталятора la-agent.sh: `ee3aedd0 91a550b9 69366932 5a0fcf75 e893f650 7403886b 24e58d3e 8390f293`
+sha256 інсталятора la-agent.sh: `c9456c66 0be58f98 7631ebf1 f35addbc 345b3b86 393e31d9 ffe4cc3c b2c9ba39`
 
 Підпис релізів: `E97E 7786 3A4C 5942 80E0 522C 1086 6CF9`
 
